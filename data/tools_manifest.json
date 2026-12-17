@@ -1,19 +1,13 @@
 {
   "schema_version": "1.3.0",
-  "last_audited": "2026-12-14T10:31:12Z",
-  "audit_timestamp": "2026-12-14 10:31:12 (UTC+8)",
+  "last_audited": "2026-12-17T10:26:50Z",
+  "audit_timestamp": "2026-12-17 10:26:50 (UTC+8)",
   "total_utilities": 24,
   "featured_tools": [
     {
-      "id": "svg-optimizer",
-      "name": "SVGO In-Browser Path Minifier",
-      "category": "Media",
-      "client_only": true
-    },
-    {
-      "id": "epoch-converter",
-      "name": "Unix Epoch & ISO-8601 Converter",
-      "category": "Data",
+      "id": "regex-tester",
+      "name": "WebAssembly RegEx Pattern Engine",
+      "category": "Development",
       "client_only": true
     },
     {
@@ -23,9 +17,9 @@
       "client_only": true
     },
     {
-      "id": "base64-url-safe",
-      "name": "Base64 URL-Safe Encoder",
-      "category": "Security",
+      "id": "svg-optimizer",
+      "name": "SVGO In-Browser Path Minifier",
+      "category": "Media",
       "client_only": true
     },
     {
@@ -38,6 +32,12 @@
       "id": "cidr-calculator",
       "name": "IPv4/IPv6 CIDR Subnet Calculator",
       "category": "Networking",
+      "client_only": true
+    },
+    {
+      "id": "base64-url-safe",
+      "name": "Base64 URL-Safe Encoder",
+      "category": "Security",
       "client_only": true
     }
   ],
